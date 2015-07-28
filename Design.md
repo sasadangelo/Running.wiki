@@ -17,7 +17,7 @@ The Running app uses these resources for the monitor activities, for example, th
 
 The way Activity and Commands interacts can be represented with a State Diagram.
 
-<iframe src="https://drive.google.com/file/d/0B4kHYSLvqUD6QjhPM2psZFlZVzQ/preview" width="640" height="480"></iframe>
+![State Diagram](https://lh5.googleusercontent.com/58QYMY7_Vu-5pM0hsms9JSTBiix7wF282lYe24jlFggZc0Wpej18_4F8PoyFBtAA6BLOulDUFvyKbyM=w1406-h620)
 
 As you can see the application starts with the Start activity. When the user press the Start button the Running activity is started where all the running parameters are monitored (distance, speed (or peace) and average speed (average peace). This monitoring can be paused with Pause command and resumed with Resume command. When the workout completes the user press stop and monitoring is stopped.
 
