@@ -12,6 +12,7 @@ Very basic app that monitor running activities.
 
 The app starts with the Start screen that has only one button: Start button.
 It is possible activate a menu where you can:
+
     * show an about page;
     * choose to show speed or peace during running activity.
 
