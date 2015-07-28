@@ -1,4 +1,4 @@
-# Welcome to the Running 0.02 wiki!
+# Welcome to Running 0.02 wiki!
 
 Very basic app that monitor running activities.
 
