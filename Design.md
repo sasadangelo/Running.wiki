@@ -8,8 +8,8 @@ In this page I am going to show you the design principles of Running app. Before
 
 **Resources:** are device that can be monitored. Examples of resource are:
 
-    * **GPS** that provide the location of the user at a specific time;
-    * **Timer** that provide information about time.
+    * GPS, that provide the location of the user at a specific time;
+    * Timer, that provide information about time.
 
 The Running app uses these resources for the monitor activities, for example, the Timer is used to monitor the duration of the workout and the GPS to monitor speed (or peace), average speed (or average peace) and distance.
 
