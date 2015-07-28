@@ -2,7 +2,7 @@
 
 In this page I am going to show you the design principles of Running app. Before to start let me introduce few basic concepts.
 
-**Activities:** is the [Activity concept in Android](http://developer.android.com/guide/components/activities.html). An Activity is an application component that provides a screen with which users can interact in order to do something, such as dial the phone, take a photo, send an email, or view a map. Each activity is given a window in which to draw its user interface. The window typically fills the screen, but may be smaller than the screen and float on top of other windows. At the moment we have only two activities: Start and Running. Start activity is the main screen
+**Activities:** is the [Activity concept in Android](http://developer.android.com/guide/components/activities.html). An Activity is an application component that provides a screen with which users can interact in order to do something, such as dial the phone, take a photo, send an email, or view a map. Each activity is given a window in which to draw its user interface. The window typically fills the screen, but may be smaller than the screen and float on top of other windows. At the moment we have only two activities: Start and Running; the former is the main one.
 
 **Commands:** are actions that user does to have a specific behavior. At the moment we have only four commands: start, stop, pause and resume.
 
