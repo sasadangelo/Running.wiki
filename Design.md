@@ -23,3 +23,4 @@ As you can see the application starts with the Start activity. When the user pre
 
 ## Resource
 
+As said above a resource is a device that can be monitored (i.e. GPS, Timer). Usually this device works with interrupt mechanism. For example, once the Timer is initialized it calls periodically a callback. The same occurs for GPS. In this case there should be a mechanism to update ...
