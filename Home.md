@@ -23,6 +23,7 @@ You can stop the clock pressing the Stop button.
 During running activity, if GPS is enable, the screen shows also speed (or peace), average speed (or average peace) and distance. If you press pause or resume this monitoring is paused or resumed.
 
 When you press stop the running activity is completed and the Start screen appear again with a summary with the following information:
+
     * duration of workout;
     * distance traveled;
     * average speed (or peace);
