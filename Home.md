@@ -1,4 +1,4 @@
-# Welcome to the Running wiki!
+# Welcome to the Running 0.02 wiki!
 
 Very basic app that monitor running activities.
 
@@ -27,3 +27,6 @@ When you press stop the running activity is completed and the Start screen appea
     * average speed (or peace);
 
 You can press Start button again to start a new workout.
+
+## Download Source Code
+You can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2).
