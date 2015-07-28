@@ -6,6 +6,13 @@ In this page I am going to show you the design principles of Running app. Before
 
 **Commands:** are actions that user issue to have a specific behavior. At the moment we have only four commands: start, stop, pause and resume.
 
+**Resources:** are device that can be monitored. Examples of resource are:
+
+    * **GPS** that provide the location of the user at a specific time;
+    * **Timer** that provide information about time.
+
+The Running app uses these resources for the monitor activities, for example, the Timer is used to monitor the duration of the workout and the GPS to monitor speed (or peace), average speed (or average peace) and distance.
+
 ## Activity Diagram
 
 The way Activity and Commands interacts can be represented with a State Diagram.
@@ -13,4 +20,6 @@ The way Activity and Commands interacts can be represented with a State Diagram.
 IMAGE
 
 As you can see the application starts with the Start activity. When the user press the Start button the Running activity is started where all the running parameters are monitored (distance, speed (or peace) and average speed (average peace). This monitoring can be paused with Pause command and resumed with Resume command. When the workout completes the user press stop and monitoring is stopped.
+
+## Resource
 
