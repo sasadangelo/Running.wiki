@@ -1,6 +1,6 @@
 # Welcome to Running 0.02 wiki!
 
-Very basic Android app that monitor running activities.
+Very basic Android app to monitor running activities.
 
 ## Features:
 1. start, stop, pause and resume a chronometer during running activity.
