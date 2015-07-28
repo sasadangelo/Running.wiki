@@ -6,7 +6,7 @@ In this page I am going to show you the design principles of Running app. Before
 
 **Commands:** are actions that user does to have a specific behavior. At the moment we have only four commands: start, stop, pause and resume.
 
-**Resources:** are device that can be monitored. Examples of resource are:
+**Resources:** are devices that can be monitored. Examples of resources are:
 
     * GPS, that provide the location of the user at a specific time;
     * Timer, that provide information about time.
