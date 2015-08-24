@@ -37,9 +37,13 @@ In our running app GPS is managed by the class GPSResource that extends Resource
 
 The GPSResource class has a LocationListener associated to it that implements an interface with callback used to react to GPS events. The methods provided by the listener are the following:
 
-* onLocationChanged, called whenever a GPS location is acquired. A location is basically a couple composed by (latitude, longitude) that give the position on the earth. [GPS location](http://www.mapsofworld.com/lat_long/italy-lat-long.html), for example, you can see latitude and longitude for several Italian cities. In addition to latitude and longitude tHE gps provide also additional info like accuracy, altitude and so on. For our app the most important attribute is the accuracy that should be always less than 10 meters to be acceptable.
-* onProviderDisabled, called when user disable the gps from android system preferences.
-* onProviderEnabled, called when user enable the gps from android system preferences.
+* **onLocationChanged**, called whenever a GPS location is acquired. A location is basically a couple composed by (latitude, longitude) that give the position on the earth. [GPS location](http://www.mapsofworld.com/lat_long/italy-lat-long.html), for example, you can see latitude and longitude for several Italian cities. In addition to latitude and longitude the GPS provide also additional info like accuracy, altitude and so on. For our app the most important attribute is the accuracy that should be always less than 10 meters to be acceptable.
+* **onProviderDisabled**, called when user disable the GPS from android system preferences.
+* **onProviderEnabled**, called when user enable the GPS from android system preferences.
+* **onStatusChanged**, called when GPS status change. We are only interested to detect when GPS is Out of 
+Service or temporary unavailable.
+
+Whenever these methods are called they always update the Observers calling the setState method. In this way the user interface will change accordingly to the info coming from GPS.
 
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
