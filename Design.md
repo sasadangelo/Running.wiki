@@ -17,7 +17,7 @@ The Running app uses these resources for the monitor activities, for example, th
 
 The way Activity and Commands interacts can be represented with a State Diagram.
 
-![State Diagram](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Resource-Class-Diagram.jpg)
+![State Diagram](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Running-Activity-Diagram.jpg)
 
 As you can see the application starts with the Start activity. When the user press the Start button the Running activity is started where all the running parameters are monitored (distance, speed (or peace) and average speed (average peace). This monitoring can be paused with Pause command and resumed with Resume command. When the workout completes the user press stop and monitoring is stopped.
 
@@ -25,7 +25,7 @@ As you can see the application starts with the Start activity. When the user pre
 
 As said above a resource is a device that can be monitored (i.e. GPS, Timer). Usually this device works with interrupt mechanism. For example, once the Timer is initialized it calls periodically a callback. The same occurs for GPS. In this case there should be a mechanism to update Activities whenever an interrupts occur. In order to do that I decided to use the [Observer Pattern](https://sourcemaking.com/design_patterns/observer).
 
-![Resource Management with Observer Pattern](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Running-Activity-Diagram.jpg)
+![Resource Management with Observer Pattern](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Resource-Class-Diagram.jpg)
 
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
