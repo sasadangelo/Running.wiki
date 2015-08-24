@@ -28,9 +28,9 @@ During running activity, if GPS is enable, the screen shows also speed (or peace
 
 When you press stop the running activity is completed and the Start screen appear again with a summary with the following information:
 
-    * duration of workout;
-    * distance traveled;
-    * average speed (or peace);
+* duration of workout;
+* distance traveled;
+* average speed (or peace);
 
 You can press Start button again to start a new workout.
 
