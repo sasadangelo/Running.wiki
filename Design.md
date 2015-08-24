@@ -72,5 +72,9 @@ Depending from preferences choose by user the speed can be displayed as speed or
 
 * peace=60/speed
 
+In order to have GPS work properly on Android system it is important to add this line to AndroindManifest.xml:
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
