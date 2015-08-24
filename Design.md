@@ -27,7 +27,7 @@ As said above a resource is a device that can be monitored (i.e. GPS, Timer). Us
 
 ![Resource Management with Observer Pattern](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Resource-Class-Diagram.jpg)
 
-## GPS
+### GPS
 
 GPS in our app is a resource. Before I introduce how GPS is managed by the app I suggest to read [How GPS works](http://www.pocketgpsworld.com/howgpsworks.php) to have a deep understand of it.
 
