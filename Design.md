@@ -6,6 +6,10 @@ The following links will give you an introduction to several concepts used in th
 
 This link will provide an introduction to Design Patterns that are solution to commonly occurring problems in software design. In particular, I suggest to get familiar with Singleton, Observer and Command patterns.
 
+[Unified Modeling Language](https://it.wikipedia.org/wiki/Unified_Modeling_Language)
+
+If you do not know what Unified Modeling Language is, I suggest to give a look to this link to get familiar with the diagram reported in this design document. It's not necessary you become an expert in this field, you only need to understand what a class and activity diagrams are in order to better understand the diagrams reported in this document.
+
 # Design
 
 In this page I am going to show you the design principles of Running app. Before to start let me introduce few basic concepts.
