@@ -45,5 +45,31 @@ Service or temporary unavailable.
 
 Whenever these methods are called they always update the Observers calling the setState method. In this way the user interface will change accordingly to the info coming from GPS.
 
+Let's define GPS Fix as the position retrived by GPS. When GPS detects the first fix the field gpsFixAcquired is set to true in order to indicate that GPS signal is available. In order to consider the GPS signal is acceptable it's important that accuracy is less than 10 meters. If GPS signal is lost the onStatusChanged is called and the field gpsFixAcquired  is set again to false.
+
+Once the GPS location is acquired and considered acceptable it is used to calculate:
+
+* distance
+* speed or peace
+* average speed or peace
+
+To do that the RunningActivity class keep track of the following information:
+
+* previous location, initially set to null;
+* total distance, initially set to 0;
+* average speed or peace, initially set to 0;
+
+whenever a new location is acquired the RunningActivity class do the following:
+
+* calculate distance from previous location using Android API;
+* calculate time passed from previous location acquisition using Android API;
+* calculate time passed from start of running session using Android API;
+* total distance = total distance + distance from previous location;
+* speed = distance from previous location/time passed from previous location acquisition;
+* average speed = total distance/time passed from start of running session.
+
+Depending from preferences choose by user the speed can be displayed as speed or peace. The formula is very easy:
+
+* peace=60/speed
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
