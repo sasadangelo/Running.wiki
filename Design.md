@@ -33,7 +33,7 @@ GPS in our app is a resource. Before I introduce how GPS is managed by the app I
 
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
-In our running app GPS is managed by the class GPSResource that extends Resource. As for several resources in our app the class is [Singleton](https://sourcemaking.com/design_patterns/singleton) in order to have only one instance of this class that it is easily accessible in whatever point of our app without use of class fields or local variables.
+In our running app GPS is managed by the class GPSResource that extends Resource. As for several resources in our app the class is a [Singleton](https://sourcemaking.com/design_patterns/singleton) in order to have only one instance of this class that it is easily accessible in whatever point of our app without use of class fields or local variables.
 
 ![GPSResource class diagram](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/GPSResource-Resource-Class-Diagram.png)
 
