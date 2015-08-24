@@ -87,4 +87,4 @@ Depending from preferences choose by user the speed can be displayed as speed or
 * _peace_=60/_speed_
 
 ## Download Source Code
-Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
+Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases) to analyze it.
