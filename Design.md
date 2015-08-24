@@ -1,4 +1,4 @@
-# Before to Read
+# Before you read
 
 The following links will give you an introduction to several concepts used in this design document:
 
