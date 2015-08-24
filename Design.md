@@ -71,5 +71,6 @@ whenever a new location is acquired the RunningActivity class do the following:
 Depending from preferences choose by user the speed can be displayed as speed or peace. The formula is very easy:
 
 * peace=60/speed
+
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
