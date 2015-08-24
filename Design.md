@@ -29,7 +29,7 @@ As said above a resource is a device that can be monitored (i.e. GPS, Timer). Us
 
 ### GPS
 
-GPS in our app is a resource. Before I introduce how GPS is managed by the app I suggest to read [How GPS works](http://www.pocketgpsworld.com/howgpsworks.php) to have a deep understand of it.
+GPS in our app is a resource. Before I introduce how GPS is managed by the app I suggest to read [How GPS works](http://www.pocketgpsworld.com/howgpsworks.php) and the [Android Location Strategies](http://developer.android.com/guide/topics/location/strategies.html) to have a deep understand of it.
 
 
 ## Download Source Code
