@@ -33,5 +33,6 @@ GPS in our app is a resource. Before I introduce how GPS is managed by the app I
 
 In our running app GPS is managed by the class GPSResource that extends Resource. As for several resources in our app the class is [Singleton](https://sourcemaking.com/design_patterns/singleton) in order to have only one instance of this class that it is easily accessible in whatever point of our app without use class fields or local variables.
 
+![GPSResource class diagram](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/GPSResource-Resource-Class-Diagram.png)
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
