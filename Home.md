@@ -17,8 +17,8 @@ The app starts with the Start screen that has only one button:
 
 The app has a menu where you can:
 
-    * show an about page;
-    * choose to show speed or peace during running activity.
+* show an about page;
+* choose to show speed or peace during running activity.
 
 If GPS is disable the Enable GPS button appear. Pressing the button the user can enable GPS.
 Once GPS is enabled the Start button appear and User can start a running session. If GPS signal is not acquired and user starts a running session a warning message will appear.
