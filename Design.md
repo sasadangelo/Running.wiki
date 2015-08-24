@@ -31,8 +31,15 @@ As said above a resource is a device that can be monitored (i.e. GPS, Timer). Us
 
 GPS in our app is a resource. Before I introduce how GPS is managed by the app I suggest to read [How GPS works](http://www.pocketgpsworld.com/howgpsworks.php) and the [Android Location Strategies](http://developer.android.com/guide/topics/location/strategies.html) to have a deep understand of it.
 
-In our running app GPS is managed by the class GPSResource that extends Resource. As for several resources in our app the class is [Singleton](https://sourcemaking.com/design_patterns/singleton) in order to have only one instance of this class that it is easily accessible in whatever point of our app without use class fields or local variables.
+In our running app GPS is managed by the class GPSResource that extends Resource. As for several resources in our app the class is [Singleton](https://sourcemaking.com/design_patterns/singleton) in order to have only one instance of this class that it is easily accessible in whatever point of our app without use of class fields or local variables.
 
 ![GPSResource class diagram](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/GPSResource-Resource-Class-Diagram.png)
+
+The GPSResource class has a LocationListener associated to it that implements an interface with callback used to react to GPS events. The methods provided by the listener are the following:
+
+* onLocationChanged, called whenever a GPS location is acquired. A location is basically a couple composed by (latitude, longitude) that give the position on the earth. [GPS location](http://www.mapsofworld.com/lat_long/italy-lat-long.html), for example, you can see latitude and longitude for several Italian cities. In addition to latitude and longitude tHE gps provide also additional info like accuracy, altitude and so on. For our app the most important attribute is the accuracy that should be always less than 10 meters to be acceptable.
+* onProviderDisabled, called when user disable the gps from android system preferences.
+* onProviderEnabled, called when user enable the gps from android system preferences.
+
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
