@@ -35,4 +35,4 @@ When you press stop the running activity is completed and the Start screen appea
 You can press Start button again to start a new workout.
 
 ## Download Source Code
-You can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2).
+You can [Download Source Code](https://github.com/sasadangelo/Running/releases).
