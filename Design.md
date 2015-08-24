@@ -29,7 +29,9 @@ As said above a resource is a device that can be monitored (i.e. GPS, Timer). Us
 
 ### GPS
 
-GPS in our app is a resource. Before I introduce how GPS is managed by the app I suggest to read [How GPS works](http://www.pocketgpsworld.com/howgpsworks.php) and the [Android Location Strategies](http://developer.android.com/guide/topics/location/strategies.html) to have a deep understand of it.
+GPS in our app is a resource. Before I introduce how GPS is managed by the app I suggest to read [How GPS works](http://www.pocketgpsworld.com/howgpsworks.php) and the [Android Location Strategies](http://developer.android.com/guide/topics/location/strategies.html) to have a deep understand of it. It's also important to remember that to have GPS work properly on Android the following line must be added to AndroindManifest.xml:
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
 In our running app GPS is managed by the class GPSResource that extends Resource. As for several resources in our app the class is [Singleton](https://sourcemaking.com/design_patterns/singleton) in order to have only one instance of this class that it is easily accessible in whatever point of our app without use of class fields or local variables.
 
@@ -71,10 +73,6 @@ whenever a new location is acquired the RunningActivity class do the following:
 Depending from preferences choose by user the speed can be displayed as speed or peace. The formula is very easy:
 
 * peace=60/speed
-
-In order to have GPS work properly on Android system it is important to add this line to AndroindManifest.xml:
-
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
