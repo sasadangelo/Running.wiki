@@ -25,7 +25,7 @@ As you can see the application starts with the Start activity. When the user pre
 
 As said above a resource is a device that can be monitored (i.e. GPS, Timer). Usually this device works with interrupt mechanism. For example, once the Timer is initialized it calls periodically a callback. The same occurs for GPS. In this case there should be a mechanism to update Activities whenever an interrupts occur. In order to do that I decided to use the [Observer Pattern](https://sourcemaking.com/design_patterns/observer).
 
-![Resource Management with Observer Pattern](https://lh4.googleusercontent.com/847EOje6-lmyaFHRU6p1I6I4MtoQQGHfe1uMLA2ZjlW55BbDH4hDEQ886xYMxXOcB3aUksyVA27BDSY=w1406-h620)
+![Resource Management with Observer Pattern](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Running-Activity-Diagram.jpg)
 
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
