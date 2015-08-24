@@ -63,28 +63,28 @@ Let's define GPS Fix as the position retrived by GPS. When GPS detects the first
 
 Once the GPS location is acquired and considered acceptable it is used to calculate:
 
-* distance
-* speed or peace
-* average speed or peace
+* _distance_
+* _speed or peace_
+* _average speed (or peace)_
 
 To do that the RunningActivity class keep track of the following information:
 
-* previous location, initially set to null;
-* total distance, initially set to 0;
-* average speed or peace, initially set to 0;
+* _previous location_, initially set to null;
+* _total distance_, initially set to 0;
+* _average speed (or peace)_, initially set to 0;
 
 whenever a new location is acquired the RunningActivity class do the following:
 
-* calculate distance from previous location using Android API;
-* calculate time passed from previous location acquisition using Android API;
-* calculate time passed from start of running session using Android API;
-* total distance = total distance + distance from previous location;
-* speed = distance from previous location/time passed from previous location acquisition;
-* average speed = total distance/time passed from start of running session.
+* calculate _distance from previous location_ using Android API;
+* calculate _time passed from previous location acquisition_ using Android API;
+* calculate _time passed from start of running session_ using Android API;
+* _total distance_ = _total distance_ + _distance from previous location_;
+* _speed_ = _distance from previous location_/_time passed from previous location acquisition_;
+* _average speed_ = _total distance_/_time passed from start of running session_.
 
 Depending from preferences choose by user the speed can be displayed as speed or peace. The formula is very easy:
 
-* peace=60/speed
+* _peace_=60/_speed_
 
 ## Download Source Code
 Now that you know the design principles behind Running you can [Download Source Code](https://github.com/sasadangelo/Running/releases/tag/0.0.2) to analyze it.
