@@ -1,3 +1,10 @@
+# Before to Read
+
+The following links will give you an introduction to several concepts used in this design document:
+
+[Design Patterns](https://sourcemaking.com/design_patterns)
+This link will provide an introduction to Design Patterns that are solution to commonly occurring problems in software design. In particular, I suggest to get familiar with Singleton, Observer and Command patterns.
+
 # Design
 
 In this page I am going to show you the design principles of Running app. Before to start let me introduce few basic concepts.
