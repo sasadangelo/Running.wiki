@@ -4,7 +4,7 @@ The following links will give you an introduction to several concepts used in th
 
 [Design Patterns](https://sourcemaking.com/design_patterns)
 
-This link will provide an introduction to Design Patterns that are solution to commonly occurring problems in software design. In particular, I suggest to get familiar with [Singleton](https://sourcemaking.com/design_patterns/singleton), [Observer](https://sourcemaking.com/design_patterns/observer) and Command patterns.
+This link will provide an introduction to Design Patterns that are solution to commonly occurring problems in software design. In particular, I suggest to get familiar with [Singleton](https://sourcemaking.com/design_patterns/singleton), [Observer](https://sourcemaking.com/design_patterns/observer) and [Command](https://sourcemaking.com/design_patterns/command) patterns.
 
 [Unified Modeling Language](https://it.wikipedia.org/wiki/Unified_Modeling_Language)
 
