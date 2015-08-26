@@ -8,7 +8,7 @@ This link will provide an introduction to Design Patterns that are solution to c
 
 [Unified Modeling Language](https://it.wikipedia.org/wiki/Unified_Modeling_Language)
 
-If you do not know what Unified Modeling Language is, I suggest to give a look to this link to get familiar with the diagram reported in this design document. It's not necessary you become an expert in this field, you only need to understand what a class and activity diagrams are in order to better understand the diagrams reported in this document.
+If you do not know what Unified Modeling Language is, I suggest to give a look to this link to get familiar with the diagram reported in this design document. It's not necessary you become an expert in this field, you only need to understand what class and activity diagrams are in order to better understand the diagrams reported in this document.
 
 # Design
 
@@ -23,7 +23,7 @@ In this page I am going to show you the design principles of Running app. Before
 * GPS, that provide the location of the user at a specific time;
 * Timer, that provide information about time.
 
-The Running app uses these resources for the monitor activities, for example, the Timer is used to monitor the duration of the workout and the GPS to monitor speed (or peace), average speed (or average peace) and distance.
+The Running app uses these resources to monitor activities. For example, the Timer is used to monitor the duration of the workout and the GPS to monitor speed (or peace), average speed (or average peace) and distance.
 
 ## Activity Diagram
 
@@ -31,11 +31,11 @@ The way Activity and Commands interacts can be represented with a State Diagram.
 
 ![State Diagram](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Running-Activity-Diagram.jpg)
 
-As you can see the application starts with the Start activity. When the user press the Start button the Running activity is started where all the running parameters are monitored (distance, speed (or peace) and average speed (average peace). This monitoring can be paused with Pause command and resumed with Resume command. When the workout completes the user press stop and monitoring is stopped.
+As you can see the application starts with the Start activity. When the user press the Start button the Running activity is started where all the running parameters are monitored: distance, speed (or peace) and average speed (or average peace). This monitoring can be paused with Pause command and resumed with Resume command. When the workout completes the monitoring can be completed pressing the Stop button.
 
 ## Resource Management
 
-As said above a resource is a device that can be monitored (i.e. GPS, Timer). Usually this device works with interrupt mechanism. For example, once the Timer is initialized it calls periodically a callback. The same occurs for GPS. In this case there should be a mechanism to update Activities whenever an interrupts occur. In order to do that I decided to use the [Observer Pattern](https://sourcemaking.com/design_patterns/observer).
+As said above a resource is a device that can be monitored (i.e. GPS, Timer). Usually this device works with interrupt mechanism. For example, once the Timer is initialized it calls periodically a callback to update a global variable that keep track of the time. The same occurs for GPS. In this case there should be a mechanism to update Activities whenever an interrupts occur. In order to do that I decided to use the [Observer Pattern](https://sourcemaking.com/design_patterns/observer).
 
 ![Resource Management with Observer Pattern](https://dl.dropboxusercontent.com/u/5465842/Run4FunWiki/Resource-Class-Diagram.jpg)
 
@@ -59,7 +59,7 @@ Service or temporary unavailable.
 
 Whenever these methods are called they always update the Observers calling the setState method. In this way the user interface will change accordingly to the info coming from GPS.
 
-Let's define GPS Fix as the position retrived by GPS. When GPS detects the first fix the field gpsFixAcquired is set to true in order to indicate that GPS signal is available. In order to consider the GPS signal is acceptable it's important that accuracy is less than 10 meters. If GPS signal is lost the onStatusChanged is called and the field gpsFixAcquired  is set again to false.
+Let's define GPS Fix as the position retrieved by GPS. When GPS detects the first fix the field gpsFixAcquired is set to true in order to indicate that GPS signal is available. In order to consider the GPS signal is acceptable it's important that accuracy is less than 10 meters. If GPS signal is lost the onStatusChanged is called and the field gpsFixAcquired  is set again to false.
 
 Once the GPS location is acquired and considered acceptable it is used to calculate:
 
@@ -82,7 +82,7 @@ whenever a new location is acquired the RunningActivity class do the following:
 * _speed_ = _distance from previous location_/_time passed from previous location acquisition_;
 * _average speed_ = _total distance_/_time passed from start of running session_.
 
-Depending from preferences choose by user the speed can be displayed as speed or peace. The formula is very easy:
+Depending on preferences chosen by the user, the speed can be displayed as speed or peace. The formula is very easy:
 
 * _peace_=60/_speed_
 
