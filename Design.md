@@ -8,7 +8,7 @@ This link will provide an introduction to Design Patterns that are solution to c
 
 [Unified Modeling Language](https://it.wikipedia.org/wiki/Unified_Modeling_Language)
 
-If you do not know what Unified Modeling Language is, I suggest to give a look to this link to get familiar with the diagram reported in this design document. It's not necessary you become an expert in this field, you only need to understand what class and activity diagrams are in order to better understand the diagrams reported in this document.
+If you do not know what Unified Modeling Language is, I suggest to give a look to this link to get familiar with the diagrams reported in this design document. It's not necessary you become an expert in this field, you only need to understand what class and activity diagrams are in order to better understand the diagrams reported in this document.
 
 # Design
 
