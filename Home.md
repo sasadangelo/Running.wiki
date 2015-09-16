@@ -3,9 +3,9 @@
 Very basic Android app to monitor running activities.
 
 ## Features:
-1. start, stop, pause and resume a chronometer during running activity.
-2. monitor speed (or peace), average speed (or average peace) and distance using GPS.
-3. enable/disable GPS monitoring using android system setting.
+1. Start, stop, pause and resume a chronometer during running activity.
+2. Monitor speed (or peace), average speed (or average peace) and distance using GPS.
+3. Enable/disable GPS monitoring using android system setting.
 4. Configure tracking of speed (in Km/h) or peace (in minute per Km).
 
 ## How it works
